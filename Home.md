@@ -1,9 +1,3 @@
-Of course. My apologies for the oversight. Here is the updated home page with the correct Markdown links to all the wiki pages we've created.
-
-You can replace the content of your `Home.md` page with this.
-
------
-
 # Welcome to the PokéAPI Parser Wiki\!
 
 This wiki provides in-depth documentation for the PokéAPI Parser project. Here you will find detailed information about its architecture, configuration, data structures, and how to contribute.
