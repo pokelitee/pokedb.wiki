@@ -1,0 +1,211 @@
+The `data` branch of the `PokéDB` repository serves as a free, public, and static JSON API. You can directly fetch the generated data in your applications without needing to run the collector yourself.
+
+## Base URL
+
+All API calls start with the following base URL:
+
+`https://raw.githubusercontent.com/zhenga8533/pokedb/data/`
+
+---
+
+## Endpoints and Examples
+
+### 1. Generation Index
+
+Provides metadata and summary lists for all data points within a specific generation.
+
+- **URL Structure**: `gen<num>/index.json`
+- **Example**: Get the index for Generation 9.
+  ```
+  [https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen9/index.json](https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen9/index.json)
+  ```
+
+### 2. Pokémon Details
+
+Provides detailed information for a specific Pokémon or one of its forms.
+
+- **URL Structure**:
+  - `gen<num>/pokemon/<pokemon-name>.json`
+  - `gen<num>/form/<form-name>.json`
+- **Example**: Get the data for Charizard in Generation 1 (which will include its historical stats and types).
+  ```
+  [https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen1/pokemon/charizard.json](https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen1/pokemon/charizard.json)
+  ```
+- **Example**: Get the data for Alolan Raichu in Generation 7.
+  ```
+  [https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen7/form/raichu-alola.json](https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen7/form/raichu-alola.json)
+  ```
+
+### 3. Other Data Points
+
+You can also fetch detailed information for abilities, items, and moves.
+
+- **URL Structure**:
+  - `gen<num>/ability/<ability-name>.json`
+  - `gen<num>/item/<item-name>.json`
+  - `gen<num>/move/<move-name>.json`
+- **Example**: Get the data for the ability "Levitate" in Generation 3.
+  ```
+  [https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen3/ability/levitate.json](https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen3/ability/levitate.json)
+  ```
+- **Example**: Get the data for the item "Choice Scarf" in Generation 9.
+  ```
+  [https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen9/item/choice-scarf.json](https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen9/item/choice-scarf.json)
+  ```
+
+---
+
+## JSON Data Structures
+
+### Pokémon Structure
+
+The Pokémon JSON files contain the most comprehensive data. The structure for a default Pokémon species is as follows:
+
+```json
+{
+  "id": 6,
+  "name": "charizard",
+  "species": "charizard",
+  "is_default": true,
+  "types": ["fire", "flying"],
+  "abilities": [
+    { "name": "blaze", "is_hidden": false, "slot": 1 },
+    { "name": "solar-power", "is_hidden": true, "slot": 3 }
+  ],
+  "stats": {
+    "hp": 78,
+    "attack": 84,
+    "defense": 78,
+    "special-attack": 109,
+    "special-defense": 85,
+    "speed": 100
+  },
+  "ev_yield": [{ "stat": "special-attack", "effort": 3 }],
+  "height": 17,
+  "weight": 905,
+  "cries": {
+    "latest": "url/to/cry.ogg",
+    "legacy": "url/to/cry.ogg"
+  },
+  "sprites": {
+    "front_default": "url/to/sprite.png",
+    "versions": {
+      // Sprites for the specific generation
+    }
+  },
+  "base_experience": 240,
+  "base_happiness": 70,
+  "capture_rate": 45,
+  "hatch_counter": 20,
+  "gender_rate": 1,
+  "has_gender_differences": false,
+  "is_baby": false,
+  "is_legendary": false,
+  "is_mythical": false,
+  "pokedex_numbers": {
+    "national": 6,
+    "kanto": 6
+  },
+  "color": "red",
+  "shape": "upright",
+  "egg_groups": ["monster", "dragon"],
+  "flavor_text": "...",
+  "genus": "Flame Pokémon",
+  "generation": "generation-i",
+  "evolution_chain": {
+    // Nested evolution chain object
+  },
+  "held_items": {
+    // Held items for the specific generation
+  },
+  "moves": {
+    "level-up": [
+      {
+        "name": "growl",
+        "level_learned_at": 1,
+        "version_groups": ["red-blue", "yellow"]
+      }
+    ],
+    "machine": [
+      {
+        "name": "mega-punch",
+        "level_learned_at": 0,
+        "version_groups": ["red-blue", "yellow"]
+      }
+    ]
+  },
+  "forms": ["charizard", "charizard-mega-x", "..."]
+}
+```
+
+_Note: Pokémon forms will have a similar structure but omit fields that are exclusive to the default species (like `evolution_chain`, `egg_groups`, etc.)._
+
+### Ability Structure
+
+```json
+{
+  "id": 26,
+  "name": "levitate",
+  "source_url": "url/to/api/ability/26/",
+  "is_main_series": true,
+  "effect": "...",
+  "short_effect": "...",
+  "flavor_text": {
+    "ruby-sapphire": "...",
+    "emerald": "..."
+  }
+}
+```
+
+### Item Structure
+
+```json
+{
+  "id": 302,
+  "name": "choice-scarf",
+  "source_url": "url/to/api/item/302/",
+  "cost": 4800,
+  "fling_power": 10,
+  "fling_effect": "choice",
+  "attributes": ["holdable", "underground"],
+  "category": "choice",
+  "effect": "...",
+  "short_effect": "...",
+  "flavor_text": {
+    "diamond-pearl": "...",
+    "platinum": "..."
+  },
+  "sprite": "url/to/sprite.png"
+}
+```
+
+### Move Structure
+
+```json
+{
+  "id": 85,
+  "name": "thunderbolt",
+  "source_url": "url/to/api/move/85/",
+  "accuracy": 100,
+  "power": 90,
+  "pp": 15,
+  "priority": 0,
+  "damage_class": "special",
+  "type": "electric",
+  "target": "selected-pokemon",
+  "generation": "generation-i",
+  "effect_chance": 10,
+  "effect": "...",
+  "short_effect": "...",
+  "flavor_text": "...",
+  "learned_by_pokemon": ["pikachu", "raichu", "..."],
+  "stat_changes": [],
+  "machine": "tm24",
+  "metadata": {
+    "ailment": "paralysis",
+    "category": "damage+ailment",
+    "ailment_chance": 10
+    // ... other metadata
+  }
+}
+```
