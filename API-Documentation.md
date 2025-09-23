@@ -25,18 +25,24 @@ Provides metadata and summary lists for all data points within a specific genera
 
 ### 2. Pokémon Details
 
-Provides detailed information for a specific Pokémon or one of its forms.
+Provides detailed information for a specific Pokémon, variant, transformation, or cosmetic form.
 
 - **URL Structure**:
-  - `gen<num>/pokemon/<pokemon-name>.json`
-  - `gen<num>/form/<form-name>.json`
-- **Example**: Get the data for Charizard in Generation 1 (which will include its historical stats and types).
+  - `gen<num>/pokemon/default/<pokemon-name>.json`
+  - `gen<num>/pokemon/variant/<variant-name>.json`
+  - `gen<num>/pokemon/transformation/<transformation-name>.json`
+  - `gen<num>/pokemon/cosmetic/<cosmetic-name>.json`
+- **Example**: Get the data for the default Charizard in Generation 1.
   ```
-  [https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen1/pokemon/charizard.json](https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen1/pokemon/charizard.json)
+  [https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen1/pokemon/default/charizard.json](https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen1/pokemon/default/charizard.json)
   ```
 - **Example**: Get the data for Alolan Raichu in Generation 7.
   ```
-  [https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen7/form/raichu-alola.json](https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen7/form/raichu-alola.json)
+  [https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen7/pokemon/variant/raichu-alola.json](https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen7/pokemon/variant/raichu-alola.json)
+  ```
+- **Example**: Get the data for Mega Charizard X in Generation 6.
+  ```
+  [https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen6/pokemon/transformation/charizard-mega-x.json](https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen6/pokemon/transformation/charizard-mega-x.json)
   ```
 
 ### 3. Other Data Points
@@ -50,10 +56,6 @@ You can also fetch detailed information for abilities, items, and moves.
 - **Example**: Get the data for the ability "Levitate" in Generation 3.
   ```
   [https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen3/ability/levitate.json](https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen3/ability/levitate.json)
-  ```
-- **Example**: Get the data for the item "Choice Scarf" in Generation 9.
-  ```
-  [https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen9/item/choice-scarf.json](https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen9/item/choice-scarf.json)
   ```
 
 ---
