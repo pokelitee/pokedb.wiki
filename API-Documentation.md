@@ -1,3 +1,6 @@
+> [!WARNING]
+> The initial datasets for **Generations 1 through 8** were generated on **September 23, 2025**. While they include all known historical changes up to that date, they are not automatically updated with the same frequency as the latest generation's data.
+
 The `data` branch of the `PokéDB` repository serves as a free, public, and static JSON API. You can directly fetch the generated data in your applications without needing to run the collector yourself.
 
 ## Base URL
