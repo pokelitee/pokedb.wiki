@@ -11,5 +11,5 @@ This dual-source approach ensures that when you request data for an older genera
 ## Quick Links
 
 * **[[Getting Started|Getting-Started]]**: For users who want to run the data collector locally.
-* **[[API Usage|API-Usage]]**: For developers who want to consume the generated data directly in their applications.
+* **[[API Documentation|API-Documentation]]**: For developers who want to consume the generated data directly in their applications.
 * **[Main Repository](https://github.com/zhenga8533/pokedb)**: Return to the main repository page.
