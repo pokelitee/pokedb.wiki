@@ -1,4 +1,4 @@
-This guide provides all the necessary steps to run the `pokedb` data collector on your local machine.
+This guide provides all the necessary steps to run the `PokéDB` data collector on your local machine.
 
 ## Prerequisites
 
