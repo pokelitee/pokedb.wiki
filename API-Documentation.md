@@ -1,7 +1,12 @@
-> [!WARNING]
-> The initial datasets for **Generations 1 through 8** were generated on **September 23, 2025**. While they include all known historical changes up to that date, they are not automatically updated with the same frequency as the latest generation's data.
+> [\!NOTE]
+> The latest generation's data is automatically updated weekly. This ensures you always have access to the most current information for the newest games.
 
-The `data` branch of the `PokéDB` repository serves as a free, public, and static JSON API. You can directly fetch the generated data in your applications without needing to run the collector yourself.
+> [\!WARNING]
+> The initial datasets for **Generations 1 through 8** were generated on **September 24, 2025**. While they include all known historical changes up to that date, they are not automatically updated with the same frequency as the latest generation's data.
+
+The `data` branch of the PokéDB repository serves as a free, public, and static JSON API. You can directly fetch the generated data in your applications without needing to run the collector yourself.
+
+---
 
 ## Base URL
 
@@ -13,7 +18,7 @@ All API calls start with the following base URL:
 
 ## Endpoints and Examples
 
-### 1. Generation Index
+### 1\. Generation Index
 
 Provides metadata and summary lists for all data points within a specific generation.
 
@@ -23,7 +28,7 @@ Provides metadata and summary lists for all data points within a specific genera
   https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen9/index.json
   ```
 
-### 2. Pokémon Details
+### 2\. Pokémon Details
 
 Provides detailed information for a specific Pokémon, variant, transformation, or cosmetic form.
 
@@ -45,7 +50,7 @@ Provides detailed information for a specific Pokémon, variant, transformation, 
   https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen6/pokemon/transformation/charizard-mega-x.json
   ```
 
-### 3. Other Data Points
+### 3\. Other Data Points
 
 You can also fetch detailed information for abilities, items, and moves.
 
@@ -114,7 +119,10 @@ The Pokémon JSON files contain the most comprehensive data. The structure for a
   "color": "red",
   "shape": "upright",
   "egg_groups": ["monster", "dragon"],
-  "flavor_text": "...",
+  "flavor_text": {
+    "red-blue": "Spits fire that is hot enough to melt boulders...",
+    "yellow": "When expelling a blast of super hot fire..."
+  },
   "genus": "Flame Pokémon",
   "generation": "generation-i",
   "evolution_chain": {
@@ -153,8 +161,11 @@ _Note: Pokémon forms will have a similar structure but omit fields that are exc
   "name": "levitate",
   "source_url": "url/to/api/ability/26/",
   "is_main_series": true,
-  "effect": "...",
-  "short_effect": "...",
+  "effect": {
+    "ruby-sapphire": "Gives full immunity to all Ground-type moves.",
+    "emerald": "Gives full immunity to all Ground-type moves."
+  },
+  "short_effect": "User is immune to Ground-type moves.",
   "flavor_text": {
     "ruby-sapphire": "...",
     "emerald": "..."
@@ -191,19 +202,42 @@ _Note: Pokémon forms will have a similar structure but omit fields that are exc
   "id": 85,
   "name": "thunderbolt",
   "source_url": "url/to/api/move/85/",
-  "accuracy": 100,
-  "power": 90,
-  "pp": 15,
+  "accuracy": {
+    "red-blue": 100,
+    "yellow": 100
+  },
+  "power": {
+    "red-blue": 95,
+    "yellow": 95
+  },
+  "pp": {
+    "red-blue": 15,
+    "yellow": 15
+  },
   "priority": 0,
   "damage_class": "special",
-  "type": "electric",
+  "type": {
+    "red-blue": "electric",
+    "yellow": "electric"
+  },
   "target": "selected-pokemon",
   "generation": "generation-i",
-  "effect_chance": 10,
-  "effect": "...",
-  "short_effect": "...",
-  "flavor_text": "...",
-  "learned_by_pokemon": ["pikachu", "raichu", "..."],
+  "effect_chance": {
+    "red-blue": 10,
+    "yellow": 10
+  },
+  "effect": {
+    "red-blue": "...",
+    "yellow": "..."
+  },
+  "short_effect": {
+    "red-blue": "...",
+    "yellow": "..."
+  },
+  "flavor_text": {
+    "red-blue": "...",
+    "yellow": "..."
+  },
   "stat_changes": [],
   "machine": "tm24",
   "metadata": {
