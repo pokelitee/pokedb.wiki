@@ -20,7 +20,7 @@ Provides metadata and summary lists for all data points within a specific genera
 - **URL Structure**: `gen<num>/index.json`
 - **Example**: Get the index for Generation 9.
   ```
-  [https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen9/index.json](https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen9/index.json)
+  https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen9/index.json
   ```
 
 ### 2. Pokémon Details
@@ -34,15 +34,15 @@ Provides detailed information for a specific Pokémon, variant, transformation, 
   - `gen<num>/pokemon/cosmetic/<cosmetic-name>.json`
 - **Example**: Get the data for the default Charizard in Generation 1.
   ```
-  [https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen1/pokemon/default/charizard.json](https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen1/pokemon/default/charizard.json)
+  https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen1/pokemon/default/charizard.json
   ```
 - **Example**: Get the data for Alolan Raichu in Generation 7.
   ```
-  [https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen7/pokemon/variant/raichu-alola.json](https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen7/pokemon/variant/raichu-alola.json)
+  https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen7/pokemon/variant/raichu-alola.json
   ```
 - **Example**: Get the data for Mega Charizard X in Generation 6.
   ```
-  [https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen6/pokemon/transformation/charizard-mega-x.json](https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen6/pokemon/transformation/charizard-mega-x.json)
+  https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen6/pokemon/transformation/charizard-mega-x.json
   ```
 
 ### 3. Other Data Points
@@ -55,7 +55,7 @@ You can also fetch detailed information for abilities, items, and moves.
   - `gen<num>/move/<move-name>.json`
 - **Example**: Get the data for the ability "Levitate" in Generation 3.
   ```
-  [https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen3/ability/levitate.json](https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen3/ability/levitate.json)
+  https://raw.githubusercontent.com/zhenga8533/pokedb/data/gen3/ability/levitate.json
   ```
 
 ---
