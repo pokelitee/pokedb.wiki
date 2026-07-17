@@ -1,15 +1,24 @@
-# Welcome to the PokéDB Wiki!
+# PokéDB
 
-Welcome to the official documentation for the **PokéDB** project. This project is a comprehensive Pokémon data collector that creates a highly accurate, generation-specific database.
+PokéDB generates validated, generation-aware Pokémon JSON using structured
+[PokéAPI](https://pokeapi.co/) data as its sole runtime source.
 
-## Project Goal
+The generated corpus is published on the repository's
+[`data` branch](https://github.com/zhenga8533/pokedb/tree/data) and can be used
+directly as a static HTTP API.
 
-The primary goal of `PokéDB` is to aggregate data from multiple sources to produce a single, reliable, and easy-to-use set of JSON files for any Pokémon generation. It intelligently combines the modern, structured data from the **PokéAPI** with historical changes (like stat, type, or ability updates) scraped from **Pokémon DB**.
+## Documentation
 
-This dual-source approach ensures that when you request data for an older generation (e.g., Generation 3), you get data that is accurate for that specific time period.
+- [API Documentation](API-Documentation)
+- [Data Model](Data-Model)
+- [Generation Semantics](Generation-Semantics)
+- [Configuration](Configuration)
 
-## Quick Links
+## Current contract
 
-* **[[Getting Started|Getting-Started]]**: For users who want to run the data collector locally.
-* **[[API Documentation|API-Documentation]]**: For developers who want to consume the generated data directly in their applications.
-* **[Main Repository](https://github.com/zhenga8533/pokedb)**: Return to the main repository page.
+The current output contract is schema version 3. It provides stable index keys,
+generation metadata, explicit historical unknowns, generation-aware evolution
+conditions, and cross-resource integrity validation.
+
+Source code and issue tracking are available in the
+[main repository](https://github.com/zhenga8533/pokedb).
