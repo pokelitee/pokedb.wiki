@@ -16,9 +16,10 @@ directly as a static HTTP API.
 
 ## Current contract
 
-The current output contract is schema version 3. It provides stable index keys,
+The current output contract is schema version 4. It provides stable index keys,
 generation metadata, explicit historical unknowns, generation-aware evolution
-conditions, and cross-resource integrity validation.
+conditions, cross-resource integrity validation, and per-record flagging of
+historical fields that are backfilled from current data rather than verified.
 
 Source code and issue tracking are available in the
 [main repository](https://github.com/zhenga8533/pokedb).

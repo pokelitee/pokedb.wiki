@@ -38,7 +38,7 @@ The index contains:
 ```json
 {
   "metadata": {
-    "schema_version": 3,
+    "schema_version": 4,
     "source": "pokeapi",
     "api_base_url": "https://pokeapi.co/api/v2/",
     "is_historical": false,
@@ -95,7 +95,7 @@ const glaceon = await fetch(
 ## Compatibility
 
 Check `metadata.schema_version` before consuming a generation. Schema versions
-1 and 2 are not compatible with schema version 3.
+1 through 3 are not compatible with schema version 4.
 
 See [Data Model](Data-Model) and [Generation Semantics](Generation-Semantics)
 for field behavior and historical limitations.
